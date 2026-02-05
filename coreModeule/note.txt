@@ -1,0 +1,36 @@
+REPL means the (>) in node which means that we don't need the console.log
+to print any thing due this reason that it will print automatically .
+example which we do in terminal
+> 2 + 3
+5
+> let a = 10
+undefined
+> a * 2
+20
+// variable and fuction
+> function add(x, y) { return x + y }
+undefined
+> add(5, 7)
+12
+🔹 What are Core Modules?
+👉 Core modules provide basic system-level functionality like:
+File handling
+HTTP servers
+OS info
+Path handling
+Events
+Streams, etc.
+// what is npm
+npm stands for node package mangager and to check the version we use npm -v.
+To initiazied = npm init
+// some example of Events
+const EventEmitter = require('events');
+let myEmitter = new EventEmitter();
+
+// Listener
+myEmitter.on('greet', () => {
+    console.log("Hello from event!");
+});
+
+// Emit event
+myEmitter.emit('greet');
